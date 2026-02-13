@@ -1,0 +1,24 @@
+.wheelWrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.canvas {
+  display: block;
+  border-radius: 50%;
+  box-shadow: 0 0 0 6px #1e293b, 0 0 0 10px #6366f1, 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.pointer {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 14px solid transparent;
+  border-right: 14px solid transparent;
+  border-top: 28px solid #f59e0b;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.4));
+  z-index: 10;
+}

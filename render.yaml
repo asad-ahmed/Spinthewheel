@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: spin-the-wheel
+    runtime: node
+    plan: free
+    buildCommand: cd client && npm install && npm run build && cd ../server && npm install && npm run build
+    startCommand: cd server && npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: CORS_ORIGIN
+        # Not needed when serving client from Express, but set for safety
+        value: ""
